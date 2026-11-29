@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-28T17:41:52+00:00",
+  "bijgewerkt": "2026-11-29T18:04:10+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2598,
         "posten_foto": 392,
         "voertuigen": 13525,
-        "voertuigen_foto": 4076
+        "voertuigen_foto": 4077
       },
       "regios": [
         {
@@ -142,7 +142,7 @@
           "posten": 141,
           "posten_foto": 23,
           "voertuigen": 547,
-          "voertuigen_foto": 136
+          "voertuigen_foto": 137
         },
         {
           "regio": "20 - Midden en West-Brabant (VRMWB)",
