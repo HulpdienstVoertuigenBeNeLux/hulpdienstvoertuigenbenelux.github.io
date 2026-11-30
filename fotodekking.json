@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-29T18:04:10+00:00",
+  "bijgewerkt": "2026-11-30T14:10:36+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,16 +7,16 @@
       "totaal": {
         "posten": 2598,
         "posten_foto": 392,
-        "voertuigen": 13525,
-        "voertuigen_foto": 4077
+        "voertuigen": 13526,
+        "voertuigen_foto": 4083
       },
       "regios": [
         {
           "regio": "1 - Groningen (VRG)",
           "posten": 89,
           "posten_foto": 11,
-          "voertuigen": 452,
-          "voertuigen_foto": 106
+          "voertuigen": 453,
+          "voertuigen_foto": 109
         },
         {
           "regio": "2 - Fryslân (VRF)",
@@ -107,14 +107,14 @@
           "posten": 33,
           "posten_foto": 5,
           "voertuigen": 176,
-          "voertuigen_foto": 60
+          "voertuigen_foto": 61
         },
         {
           "regio": "15 - Haaglanden (VRH)",
           "posten": 67,
           "posten_foto": 10,
           "voertuigen": 447,
-          "voertuigen_foto": 167
+          "voertuigen_foto": 169
         },
         {
           "regio": "16 - Hollands Midden (VRHM)",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1519,
-        "posten_foto": 54,
+        "posten_foto": 56,
         "voertuigen": 8721,
-        "voertuigen_foto": 853
+        "voertuigen_foto": 866
       },
       "regios": [
         {
@@ -586,9 +586,9 @@
         {
           "regio": "Oost-Vlaanderen Zone - Waasland",
           "posten": 31,
-          "posten_foto": 2,
+          "posten_foto": 4,
           "voertuigen": 204,
-          "voertuigen_foto": 34
+          "voertuigen_foto": 46
         },
         {
           "regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
@@ -630,7 +630,7 @@
           "posten": 39,
           "posten_foto": 2,
           "voertuigen": 240,
-          "voertuigen_foto": 24
+          "voertuigen_foto": 25
         },
         {
           "regio": "West-Vlaanderen Zone - Midwest",
