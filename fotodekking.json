@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2026-11-30T14:10:36+00:00",
+  "bijgewerkt": "2026-12-01T05:58:46+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
         "posten": 2598,
-        "posten_foto": 392,
+        "posten_foto": 393,
         "voertuigen": 13526,
-        "voertuigen_foto": 4083
+        "voertuigen_foto": 4093
       },
       "regios": [
         {
@@ -133,9 +133,9 @@
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
           "posten": 69,
-          "posten_foto": 12,
+          "posten_foto": 13,
           "voertuigen": 401,
-          "voertuigen_foto": 130
+          "voertuigen_foto": 133
         },
         {
           "regio": "19 - Zeeland (VRZ)",
@@ -163,7 +163,7 @@
           "posten": 74,
           "posten_foto": 41,
           "voertuigen": 418,
-          "voertuigen_foto": 196
+          "voertuigen_foto": 203
         },
         {
           "regio": "23 - Limburg-Noord (VRLN)",
@@ -391,7 +391,7 @@
         "posten": 1519,
         "posten_foto": 56,
         "voertuigen": 8721,
-        "voertuigen_foto": 866
+        "voertuigen_foto": 869
       },
       "regios": [
         {
@@ -630,7 +630,7 @@
           "posten": 39,
           "posten_foto": 2,
           "voertuigen": 240,
-          "voertuigen_foto": 25
+          "voertuigen_foto": 28
         },
         {
           "regio": "West-Vlaanderen Zone - Midwest",
