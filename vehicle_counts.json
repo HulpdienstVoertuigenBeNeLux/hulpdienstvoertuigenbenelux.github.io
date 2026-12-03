@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 823
+        "aantal": 817
     },
     {
         "afkorting": "DAT",
@@ -17,7 +17,7 @@
     {
         "afkorting": "PM",
         "type": "Personeel/materieelvoertuig",
-        "aantal": 144
+        "aantal": 145
     },
     {
         "afkorting": "PMT",
@@ -352,7 +352,7 @@
     {
         "afkorting": "SBH",
         "type": "Schuimblushaakarmbak",
-        "aantal": 21
+        "aantal": 22
     },
     {
         "afkorting": "SBT",
@@ -392,7 +392,7 @@
     {
         "afkorting": "MSA",
         "type": "Motorspuitaanhanger",
-        "aantal": 101
+        "aantal": 108
     },
     {
         "afkorting": "SL-KW",
@@ -682,7 +682,7 @@
     {
         "afkorting": "GM",
         "type": "Gereedschap/materieelvoertuig",
-        "aantal": 132
+        "aantal": 131
     },
     {
         "afkorting": "GMT",
@@ -1127,7 +1127,7 @@
     {
         "afkorting": "DB-DF",
         "type": "Dienstbus Defensie",
-        "aantal": 19
+        "aantal": 20
     },
     {
         "afkorting": "PM-DF",
@@ -1362,7 +1362,7 @@
     {
         "afkorting": "BMH-OTO",
         "type": "Bijzonder materieel haakarmbak t.b.v. opleiding, training en oefenen",
-        "aantal": 62
+        "aantal": 63
     },
     {
         "afkorting": "TS-OTO",
