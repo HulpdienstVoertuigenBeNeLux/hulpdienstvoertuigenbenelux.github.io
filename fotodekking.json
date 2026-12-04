@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-04T04:40:34+00:00",
+  "bijgewerkt": "2026-12-04T15:12:24+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2599,
         "posten_foto": 397,
         "voertuigen": 13529,
-        "voertuigen_foto": 4132
+        "voertuigen_foto": 4130
       },
       "regios": [
         {
@@ -72,7 +72,7 @@
           "posten": 143,
           "posten_foto": 39,
           "voertuigen": 737,
-          "voertuigen_foto": 282
+          "voertuigen_foto": 281
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
@@ -128,7 +128,7 @@
           "posten": 153,
           "posten_foto": 26,
           "voertuigen": 1073,
-          "voertuigen_foto": 419
+          "voertuigen_foto": 418
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
