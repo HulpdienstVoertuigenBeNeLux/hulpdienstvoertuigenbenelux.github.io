@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 817
+        "aantal": 819
     },
     {
         "afkorting": "DAT",
@@ -167,7 +167,7 @@
     {
         "afkorting": "VK-GS",
         "type": "Verkenningsvoertuig IBGS",
-        "aantal": 79
+        "aantal": 78
     },
     {
         "afkorting": "OG",
@@ -902,7 +902,7 @@
     {
         "afkorting": "CO-MU",
         "type": "Commando voertuig multidisciplinair",
-        "aantal": 17
+        "aantal": 18
     },
     {
         "afkorting": "COH-MU",
@@ -1362,7 +1362,7 @@
     {
         "afkorting": "BMH-OTO",
         "type": "Bijzonder materieel haakarmbak t.b.v. opleiding, training en oefenen",
-        "aantal": 63
+        "aantal": 62
     },
     {
         "afkorting": "TS-OTO",
@@ -1385,6 +1385,11 @@
         "aantal": 3
     },
     {
+        "afkorting": "VC",
+        "type": "Verbindingscommando voertuig",
+        "aantal": 1
+    },
+    {
         "afkorting": "CAH-BH",
         "type": "Calamiteitenhaakarmbak bedrijfshulpverlening",
         "aantal": 1
@@ -1398,5 +1403,10 @@
         "afkorting": "COUGAR",
         "type": "Cougar Defensie t.b.v. FBO",
         "aantal": 17
+    },
+    {
+        "afkorting": "TEST",
+        "type": "TES",
+        "aantal": 1
     }
 ]
