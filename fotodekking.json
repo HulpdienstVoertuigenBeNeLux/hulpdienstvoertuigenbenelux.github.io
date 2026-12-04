@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-03T02:53:15+00:00",
+  "bijgewerkt": "2026-12-04T04:40:34+00:00",
   "landen": [
     {
       "code": "NL",
@@ -390,7 +390,7 @@
       "totaal": {
         "posten": 1519,
         "posten_foto": 56,
-        "voertuigen": 8717,
+        "voertuigen": 8716,
         "voertuigen_foto": 896
       },
       "regios": [
@@ -461,7 +461,7 @@
           "regio": "Limburg Zone - Noord",
           "posten": 24,
           "posten_foto": 4,
-          "voertuigen": 137,
+          "voertuigen": 139,
           "voertuigen_foto": 52
         },
         {
@@ -601,14 +601,14 @@
           "regio": "Vlaams-Brabant Zone - Oost",
           "posten": 62,
           "posten_foto": 0,
-          "voertuigen": 324,
+          "voertuigen": 322,
           "voertuigen_foto": 17
         },
         {
           "regio": "Vlaams-Brabant Zone - West",
           "posten": 64,
           "posten_foto": 0,
-          "voertuigen": 329,
+          "voertuigen": 330,
           "voertuigen_foto": 29
         },
         {
@@ -629,7 +629,7 @@
           "regio": "West-Vlaanderen Zone - Fluvia",
           "posten": 39,
           "posten_foto": 2,
-          "voertuigen": 240,
+          "voertuigen": 239,
           "voertuigen_foto": 28
         },
         {
@@ -643,7 +643,7 @@
           "regio": "West-Vlaanderen Zone - Westhoek",
           "posten": 79,
           "posten_foto": 5,
-          "voertuigen": 322,
+          "voertuigen": 321,
           "voertuigen_foto": 74
         },
         {
