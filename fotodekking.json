@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-04T15:12:24+00:00",
+  "bijgewerkt": "2026-12-04T22:40:26+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2599,
         "posten_foto": 397,
-        "voertuigen": 13529,
-        "voertuigen_foto": 4130
+        "voertuigen": 13532,
+        "voertuigen_foto": 4151
       },
       "regios": [
         {
@@ -51,7 +51,7 @@
           "posten": 105,
           "posten_foto": 18,
           "voertuigen": 556,
-          "voertuigen_foto": 199
+          "voertuigen_foto": 198
         },
         {
           "regio": "7 - Gelderland-Midden (VGGM)",
@@ -128,7 +128,7 @@
           "posten": 153,
           "posten_foto": 26,
           "voertuigen": 1073,
-          "voertuigen_foto": 418
+          "voertuigen_foto": 417
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
@@ -162,8 +162,8 @@
           "regio": "22 - Brabant-Zuidoost (VRBZO)",
           "posten": 74,
           "posten_foto": 41,
-          "voertuigen": 418,
-          "voertuigen_foto": 204
+          "voertuigen": 420,
+          "voertuigen_foto": 227
         },
         {
           "regio": "23 - Limburg-Noord (VRLN)",
@@ -171,6 +171,13 @@
           "posten_foto": 18,
           "voertuigen": 381,
           "voertuigen_foto": 142
+        },
+        {
+          "regio": "24 - Zuid-Limburg",
+          "posten": 0,
+          "posten_foto": 0,
+          "voertuigen": 1,
+          "voertuigen_foto": 0
         },
         {
           "regio": "24 - Zuid-Limburg (VRZL)",
@@ -390,8 +397,8 @@
       "totaal": {
         "posten": 1519,
         "posten_foto": 56,
-        "voertuigen": 8716,
-        "voertuigen_foto": 896
+        "voertuigen": 8713,
+        "voertuigen_foto": 900
       },
       "regios": [
         {
@@ -427,7 +434,7 @@
           "posten": 25,
           "posten_foto": 6,
           "voertuigen": 202,
-          "voertuigen_foto": 59
+          "voertuigen_foto": 60
         },
         {
           "regio": "Brussel Zone - Brussel",
@@ -454,7 +461,7 @@
           "regio": "Henegouwen Zone - Wallonie Picarde",
           "posten": 42,
           "posten_foto": 2,
-          "voertuigen": 262,
+          "voertuigen": 259,
           "voertuigen_foto": 40
         },
         {
@@ -644,7 +651,7 @@
           "posten": 79,
           "posten_foto": 5,
           "voertuigen": 321,
-          "voertuigen_foto": 74
+          "voertuigen_foto": 77
         },
         {
           "regio": "(geen regio)",
