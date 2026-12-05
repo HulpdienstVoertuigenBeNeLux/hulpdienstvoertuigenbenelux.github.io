@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-05T08:13:13+00:00",
+  "bijgewerkt": "2026-12-05T18:17:27+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2599,
         "posten_foto": 400,
         "voertuigen": 13532,
-        "voertuigen_foto": 4152
+        "voertuigen_foto": 4190
       },
       "regios": [
         {
@@ -58,21 +58,21 @@
           "posten": 79,
           "posten_foto": 7,
           "voertuigen": 426,
-          "voertuigen_foto": 138
+          "voertuigen_foto": 157
         },
         {
           "regio": "8 - Gelderland-Zuid (VRGZ)",
           "posten": 68,
           "posten_foto": 20,
           "voertuigen": 391,
-          "voertuigen_foto": 187
+          "voertuigen_foto": 195
         },
         {
           "regio": "9 - Utrecht (VRU)",
           "posten": 143,
           "posten_foto": 39,
           "voertuigen": 737,
-          "voertuigen_foto": 281
+          "voertuigen_foto": 283
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
@@ -100,7 +100,7 @@
           "posten": 61,
           "posten_foto": 10,
           "voertuigen": 411,
-          "voertuigen_foto": 143
+          "voertuigen_foto": 147
         },
         {
           "regio": "14 - Gooi en Vechtstreek (VRGV)",
@@ -205,7 +205,7 @@
           "posten": 19,
           "posten_foto": 0,
           "voertuigen": 182,
-          "voertuigen_foto": 72
+          "voertuigen_foto": 77
         },
         {
           "regio": "AD-POL",
@@ -397,7 +397,7 @@
       "totaal": {
         "posten": 1519,
         "posten_foto": 56,
-        "voertuigen": 8707,
+        "voertuigen": 8700,
         "voertuigen_foto": 900
       },
       "regios": [
@@ -419,14 +419,14 @@
           "regio": "Antwerpen Zone - Rand",
           "posten": 55,
           "posten_foto": 2,
-          "voertuigen": 706,
+          "voertuigen": 705,
           "voertuigen_foto": 31
         },
         {
           "regio": "Antwerpen Zone - Rivierenland",
           "posten": 45,
           "posten_foto": 1,
-          "voertuigen": 345,
+          "voertuigen": 343,
           "voertuigen_foto": 24
         },
         {
@@ -517,7 +517,7 @@
           "regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
           "posten": 30,
           "posten_foto": 2,
-          "voertuigen": 183,
+          "voertuigen": 179,
           "voertuigen_foto": 27
         },
         {
@@ -566,7 +566,7 @@
           "regio": "Oost-Vlaanderen Zone - Centrum",
           "posten": 62,
           "posten_foto": 1,
-          "voertuigen": 353,
+          "voertuigen": 352,
           "voertuigen_foto": 24
         },
         {
@@ -580,7 +580,7 @@
           "regio": "Oost-Vlaanderen Zone - Oost",
           "posten": 25,
           "posten_foto": 0,
-          "voertuigen": 156,
+          "voertuigen": 157,
           "voertuigen_foto": 11
         },
         {
