@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2026-12-04T22:40:26+00:00",
+  "bijgewerkt": "2026-12-05T08:13:13+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
         "posten": 2599,
-        "posten_foto": 397,
+        "posten_foto": 400,
         "voertuigen": 13532,
-        "voertuigen_foto": 4151
+        "voertuigen_foto": 4152
       },
       "regios": [
         {
@@ -119,7 +119,7 @@
         {
           "regio": "16 - Hollands Midden (VRHM)",
           "posten": 84,
-          "posten_foto": 7,
+          "posten_foto": 10,
           "voertuigen": 449,
           "voertuigen_foto": 277
         },
@@ -254,7 +254,7 @@
           "posten": 32,
           "posten_foto": 0,
           "voertuigen": 47,
-          "voertuigen_foto": 3
+          "voertuigen_foto": 4
         },
         {
           "regio": "LB-POL",
@@ -397,7 +397,7 @@
       "totaal": {
         "posten": 1519,
         "posten_foto": 56,
-        "voertuigen": 8713,
+        "voertuigen": 8707,
         "voertuigen_foto": 900
       },
       "regios": [
@@ -510,7 +510,7 @@
           "regio": "Luik Zone - IILE-SRI",
           "posten": 57,
           "posten_foto": 0,
-          "voertuigen": 468,
+          "voertuigen": 462,
           "voertuigen_foto": 7
         },
         {
