@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 830
+        "aantal": 831
     },
     {
         "afkorting": "DAT",
@@ -62,7 +62,7 @@
     {
         "afkorting": "OR",
         "type": "Oppervlakte reddingsteam voertuig",
-        "aantal": 43
+        "aantal": 44
     },
     {
         "afkorting": "WO",
@@ -177,7 +177,7 @@
     {
         "afkorting": "TS",
         "type": "Tankautospuit",
-        "aantal": 1147
+        "aantal": 1148
     },
     {
         "afkorting": "TST",
@@ -1147,7 +1147,7 @@
     {
         "afkorting": "TST-DF",
         "type": "Tankautospuit terreinvaardig Defensie",
-        "aantal": 16
+        "aantal": 18
     },
     {
         "afkorting": "HW-DF",
