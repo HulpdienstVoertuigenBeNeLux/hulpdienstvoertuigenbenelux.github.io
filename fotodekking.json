@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-06T18:04:04+00:00",
+  "bijgewerkt": "2026-12-07T00:29:28+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2600,
         "posten_foto": 403,
         "voertuigen": 13539,
-        "voertuigen_foto": 4205
+        "voertuigen_foto": 4207
       },
       "regios": [
         {
@@ -16,7 +16,7 @@
           "posten": 88,
           "posten_foto": 13,
           "voertuigen": 452,
-          "voertuigen_foto": 117
+          "voertuigen_foto": 119
         },
         {
           "regio": "2 - Fryslân (VRF)",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1519,
-        "posten_foto": 56,
-        "voertuigen": 8678,
-        "voertuigen_foto": 900
+        "posten_foto": 57,
+        "voertuigen": 8656,
+        "voertuigen_foto": 912
       },
       "regios": [
         {
@@ -419,7 +419,7 @@
           "regio": "Antwerpen Zone - Rivierenland",
           "posten": 45,
           "posten_foto": 1,
-          "voertuigen": 343,
+          "voertuigen": 339,
           "voertuigen_foto": 24
         },
         {
@@ -524,7 +524,7 @@
           "regio": "Luxemburg Zone - Luxemburg",
           "posten": 67,
           "posten_foto": 1,
-          "voertuigen": 458,
+          "voertuigen": 440,
           "voertuigen_foto": 11
         },
         {
@@ -593,9 +593,9 @@
         {
           "regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
           "posten": 33,
-          "posten_foto": 2,
+          "posten_foto": 3,
           "voertuigen": 220,
-          "voertuigen_foto": 50
+          "voertuigen_foto": 62
         },
         {
           "regio": "Vlaams-Brabant Zone - Oost",
