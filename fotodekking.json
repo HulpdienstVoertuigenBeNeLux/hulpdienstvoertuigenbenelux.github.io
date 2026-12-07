@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-07T00:29:28+00:00",
+  "bijgewerkt": "2026-12-07T08:50:23+00:00",
   "landen": [
     {
       "code": "NL",
@@ -391,7 +391,7 @@
         "posten": 1519,
         "posten_foto": 57,
         "voertuigen": 8656,
-        "voertuigen_foto": 912
+        "voertuigen_foto": 918
       },
       "regios": [
         {
@@ -434,7 +434,7 @@
           "posten": 65,
           "posten_foto": 0,
           "voertuigen": 398,
-          "voertuigen_foto": 11
+          "voertuigen_foto": 12
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Centre",
@@ -476,7 +476,7 @@
           "posten": 46,
           "posten_foto": 4,
           "voertuigen": 285,
-          "voertuigen_foto": 48
+          "voertuigen_foto": 51
         },
         {
           "regio": "Luik Zone - DG",
@@ -602,7 +602,7 @@
           "posten": 62,
           "posten_foto": 0,
           "voertuigen": 322,
-          "voertuigen_foto": 17
+          "voertuigen_foto": 19
         },
         {
           "regio": "Vlaams-Brabant Zone - West",
