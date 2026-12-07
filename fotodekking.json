@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2026-12-07T08:50:23+00:00",
+  "bijgewerkt": "2026-12-07T23:08:20+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
-        "posten": 2600,
+        "posten": 2601,
         "posten_foto": 403,
-        "voertuigen": 13539,
-        "voertuigen_foto": 4207
+        "voertuigen": 13540,
+        "voertuigen_foto": 4208
       },
       "regios": [
         {
@@ -30,7 +30,7 @@
           "posten": 87,
           "posten_foto": 11,
           "voertuigen": 361,
-          "voertuigen_foto": 101
+          "voertuigen_foto": 102
         },
         {
           "regio": "4 - IJsselland (VRIJ)",
@@ -377,9 +377,9 @@
         },
         {
           "regio": "(geen regio)",
-          "posten": 6,
+          "posten": 7,
           "posten_foto": 0,
-          "voertuigen": 48,
+          "voertuigen": 49,
           "voertuigen_foto": 19
         }
       ]
@@ -388,12 +388,19 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1519,
+        "posten": 1520,
         "posten_foto": 57,
-        "voertuigen": 8656,
+        "voertuigen": 8657,
         "voertuigen_foto": 918
       },
       "regios": [
+        {
+          "regio": "-",
+          "posten": 1,
+          "posten_foto": 0,
+          "voertuigen": 0,
+          "voertuigen_foto": 0
+        },
         {
           "regio": "Antwerpen Zone - Antwerpen",
           "posten": 38,
@@ -650,7 +657,7 @@
           "regio": "(geen regio)",
           "posten": 5,
           "posten_foto": 0,
-          "voertuigen": 24,
+          "voertuigen": 25,
           "voertuigen_foto": 0
         }
       ]
@@ -659,9 +666,9 @@
       "code": "LUX",
       "naam": "Luxemburg",
       "totaal": {
-        "posten": 200,
+        "posten": 201,
         "posten_foto": 5,
-        "voertuigen": 1278,
+        "voertuigen": 1279,
         "voertuigen_foto": 150
       },
       "regios": [
@@ -692,6 +699,13 @@
           "posten_foto": 4,
           "voertuigen": 205,
           "voertuigen_foto": 21
+        },
+        {
+          "regio": "(geen regio)",
+          "posten": 1,
+          "posten_foto": 0,
+          "voertuigen": 1,
+          "voertuigen_foto": 0
         }
       ]
     }
