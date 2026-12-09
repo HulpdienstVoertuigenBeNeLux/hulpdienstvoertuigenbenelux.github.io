@@ -12,7 +12,7 @@
     {
         "afkorting": "DB",
         "type": "Dienstbus",
-        "aantal": 716
+        "aantal": 717
     },
     {
         "afkorting": "PM",
@@ -1357,7 +1357,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 146
+        "aantal": 145
     },
     {
         "afkorting": "BMH-OTO",
