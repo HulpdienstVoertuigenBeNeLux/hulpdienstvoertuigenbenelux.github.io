@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-08T23:41:38+00:00",
+  "bijgewerkt": "2026-12-09T11:49:41+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2600,
         "posten_foto": 423,
-        "voertuigen": 13536,
-        "voertuigen_foto": 4250
+        "voertuigen": 13537,
+        "voertuigen_foto": 4259
       },
       "regios": [
         {
@@ -23,7 +23,7 @@
           "posten": 154,
           "posten_foto": 14,
           "voertuigen": 571,
-          "voertuigen_foto": 83
+          "voertuigen_foto": 90
         },
         {
           "regio": "3 - Drenthe (VRD)",
@@ -57,7 +57,7 @@
           "regio": "7 - Gelderland-Midden (VGGM)",
           "posten": 79,
           "posten_foto": 8,
-          "voertuigen": 426,
+          "voertuigen": 427,
           "voertuigen_foto": 157
         },
         {
@@ -128,7 +128,7 @@
           "posten": 153,
           "posten_foto": 27,
           "voertuigen": 1073,
-          "voertuigen_foto": 428
+          "voertuigen_foto": 430
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
