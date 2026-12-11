@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 831
+        "aantal": 839
     },
     {
         "afkorting": "DAT",
@@ -12,7 +12,7 @@
     {
         "afkorting": "DB",
         "type": "Dienstbus",
-        "aantal": 717
+        "aantal": 718
     },
     {
         "afkorting": "PM",
@@ -342,7 +342,7 @@
     {
         "afkorting": "SB",
         "type": "Schuimblusvoertuig",
-        "aantal": 25
+        "aantal": 26
     },
     {
         "afkorting": "SBA",
@@ -392,7 +392,7 @@
     {
         "afkorting": "MSA",
         "type": "Motorspuitaanhanger",
-        "aantal": 108
+        "aantal": 109
     },
     {
         "afkorting": "SL-KW",
@@ -422,12 +422,12 @@
     {
         "afkorting": "DPA-GW",
         "type": "Dompelpompaanhanger grootschalige watervoorziening",
-        "aantal": 18
+        "aantal": 19
     },
     {
         "afkorting": "DPH-GW",
         "type": "Dompelpomphaakarmbak grootschalige watervoorziening",
-        "aantal": 77
+        "aantal": 80
     },
     {
         "afkorting": "SL-GW",
@@ -747,7 +747,7 @@
     {
         "afkorting": "LOA",
         "type": "Logistiek aanhanger",
-        "aantal": 28
+        "aantal": 30
     },
     {
         "afkorting": "LOH",
@@ -777,7 +777,7 @@
     {
         "afkorting": "MFT-VER",
         "type": "Multifunctioneel voertuig terreinvaardig verreiker",
-        "aantal": 10
+        "aantal": 12
     },
     {
         "afkorting": "QR",
@@ -862,7 +862,7 @@
     {
         "afkorting": "VZH",
         "type": "Verzorgingshaakarmbak",
-        "aantal": 33
+        "aantal": 34
     },
     {
         "afkorting": "VZH-KA",
@@ -1067,7 +1067,7 @@
     {
         "afkorting": "PR",
         "type": "Preventie",
-        "aantal": 6
+        "aantal": 5
     },
     {
         "afkorting": "ROL",
@@ -1122,7 +1122,7 @@
     {
         "afkorting": "DA-DF",
         "type": "Dienstauto Defensie",
-        "aantal": 2
+        "aantal": 3
     },
     {
         "afkorting": "DB-DF",
@@ -1237,12 +1237,12 @@
     {
         "afkorting": "DB-BB",
         "type": "Dienstbus bedrijfsbrandweer",
-        "aantal": 10
+        "aantal": 11
     },
     {
         "afkorting": "TS-BB",
         "type": "Tankautospuit bedrijfsbrandweer",
-        "aantal": 46
+        "aantal": 47
     },
     {
         "afkorting": "SB-BB",
@@ -1257,7 +1257,7 @@
     {
         "afkorting": "HA-BB",
         "type": "Haakarmvoertuig bedrijfsbrandweer",
-        "aantal": 18
+        "aantal": 19
     },
     {
         "afkorting": "OVD-BB",
@@ -1267,7 +1267,7 @@
     {
         "afkorting": "PM-BB",
         "type": "Personeel/materieelvoertuig bedrijfsbrandweer",
-        "aantal": 11
+        "aantal": 12
     },
     {
         "afkorting": "GS-BB",
@@ -1282,7 +1282,7 @@
     {
         "afkorting": "AS-BB",
         "type": "Autospuit bedrijfsbrandweer",
-        "aantal": 2
+        "aantal": 3
     },
     {
         "afkorting": "GMH-BB",
@@ -1297,7 +1297,7 @@
     {
         "afkorting": "DPH-BB",
         "type": "Dompelpomphaakarmbak bedrijfsbrandweer",
-        "aantal": 3
+        "aantal": 4
     },
     {
         "afkorting": "SLH-BB",
@@ -1307,7 +1307,7 @@
     {
         "afkorting": "SVH-BB",
         "type": "Schuimvormend middel haakarmbak bedrijfsbrandweer",
-        "aantal": 8
+        "aantal": 9
     },
     {
         "afkorting": "WKH-BB",
@@ -1357,7 +1357,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 145
+        "aantal": 150
     },
     {
         "afkorting": "BMH-OTO",
