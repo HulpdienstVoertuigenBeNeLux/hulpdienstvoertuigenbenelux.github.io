@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 839
+        "aantal": 838
     },
     {
         "afkorting": "DAT",
@@ -162,7 +162,7 @@
     {
         "afkorting": "OSH",
         "type": "Olieschermen haakarmbak",
-        "aantal": 19
+        "aantal": 20
     },
     {
         "afkorting": "VK-GS",
@@ -452,7 +452,7 @@
     {
         "afkorting": "BMH-TPB",
         "type": "Bijzonder materieel haakarmbak tankputbrandbestrijding",
-        "aantal": 3
+        "aantal": 4
     },
     {
         "afkorting": "MSH-TPB",
@@ -482,7 +482,7 @@
     {
         "afkorting": "WKA-TPB",
         "type": "Waterkanonaanhanger tankputbrandbestrijding",
-        "aantal": 4
+        "aantal": 5
     },
     {
         "afkorting": "VNA",
@@ -707,7 +707,7 @@
     {
         "afkorting": "HA",
         "type": "Haakarmvoertuig",
-        "aantal": 245
+        "aantal": 246
     },
     {
         "afkorting": "HA-KR",
@@ -1320,11 +1320,6 @@
         "aantal": 3
     },
     {
-        "afkorting": "MSA-BB",
-        "type": "Motorspuitaanhanger bedrijfsbrandweer",
-        "aantal": 1
-    },
-    {
         "afkorting": "SI-BB",
         "type": "Snel inzetbaar voertuig bedrijfsbrandweer",
         "aantal": 2
@@ -1357,7 +1352,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 150
+        "aantal": 151
     },
     {
         "afkorting": "BMH-OTO",
