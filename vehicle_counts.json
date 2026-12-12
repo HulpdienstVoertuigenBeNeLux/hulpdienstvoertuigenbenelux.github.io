@@ -22,7 +22,7 @@
     {
         "afkorting": "PMT",
         "type": "Personeel/materieelvoertuig terreinvaardig",
-        "aantal": 15
+        "aantal": 14
     },
     {
         "afkorting": "BRV-K",
@@ -107,7 +107,7 @@
     {
         "afkorting": "GS",
         "type": "Gevaarlijke stoffen voertuig",
-        "aantal": 9
+        "aantal": 8
     },
     {
         "afkorting": "GSA",
@@ -177,7 +177,7 @@
     {
         "afkorting": "TS",
         "type": "Tankautospuit",
-        "aantal": 1147
+        "aantal": 1148
     },
     {
         "afkorting": "TST",
@@ -697,7 +697,7 @@
     {
         "afkorting": "TK-K",
         "type": "Trekker klein",
-        "aantal": 5
+        "aantal": 6
     },
     {
         "afkorting": "TK-G",
@@ -737,7 +737,7 @@
     {
         "afkorting": "LO",
         "type": "Logistiek voertuig",
-        "aantal": 110
+        "aantal": 111
     },
     {
         "afkorting": "LO-KR",
@@ -747,7 +747,7 @@
     {
         "afkorting": "LOA",
         "type": "Logistiek aanhanger",
-        "aantal": 30
+        "aantal": 29
     },
     {
         "afkorting": "LOH",
