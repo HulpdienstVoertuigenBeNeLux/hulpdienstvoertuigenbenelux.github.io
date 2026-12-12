@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-12T06:00:22+00:00",
+  "bijgewerkt": "2026-12-12T22:34:55+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2603,
         "posten_foto": 487,
-        "voertuigen": 13574,
-        "voertuigen_foto": 4875
+        "voertuigen": 13569,
+        "voertuigen_foto": 4879
       },
       "regios": [
         {
@@ -128,14 +128,14 @@
           "posten": 153,
           "posten_foto": 34,
           "voertuigen": 1083,
-          "voertuigen_foto": 457
+          "voertuigen_foto": 459
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
           "posten": 69,
           "posten_foto": 18,
           "voertuigen": 403,
-          "voertuigen_foto": 170
+          "voertuigen_foto": 173
         },
         {
           "regio": "19 - Zeeland (VRZ)",
@@ -155,8 +155,8 @@
           "regio": "21 - Brabant-Noord (VRBN)",
           "posten": 78,
           "posten_foto": 22,
-          "voertuigen": 369,
-          "voertuigen_foto": 112
+          "voertuigen": 364,
+          "voertuigen_foto": 111
         },
         {
           "regio": "22 - Brabant-Zuidoost (VRBZO)",
@@ -388,18 +388,18 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1519,
-        "posten_foto": 58,
+        "posten": 1520,
+        "posten_foto": 60,
         "voertuigen": 8623,
-        "voertuigen_foto": 968
+        "voertuigen_foto": 1007
       },
       "regios": [
         {
           "regio": "Antwerpen Zone - Antwerpen",
           "posten": 38,
           "posten_foto": 3,
-          "voertuigen": 244,
-          "voertuigen_foto": 54
+          "voertuigen": 243,
+          "voertuigen_foto": 57
         },
         {
           "regio": "Antwerpen Zone - Kempen",
@@ -497,7 +497,7 @@
           "posten": 16,
           "posten_foto": 0,
           "voertuigen": 73,
-          "voertuigen_foto": 1
+          "voertuigen_foto": 2
         },
         {
           "regio": "Luik Zone - IILE-SRI",
@@ -522,10 +522,10 @@
         },
         {
           "regio": "Luxemburg Zone - Luxemburg",
-          "posten": 67,
-          "posten_foto": 1,
-          "voertuigen": 440,
-          "voertuigen_foto": 11
+          "posten": 68,
+          "posten_foto": 3,
+          "voertuigen": 441,
+          "voertuigen_foto": 46
         },
         {
           "regio": "Namen Zone - Dinaphi",
@@ -549,18 +549,11 @@
           "voertuigen_foto": 6
         },
         {
-          "regio": "Oost-Vlaanderen",
-          "posten": 1,
-          "posten_foto": 0,
-          "voertuigen": 17,
-          "voertuigen_foto": 8
-        },
-        {
           "regio": "Oost-Vlaanderen Zone - Centrum",
-          "posten": 62,
+          "posten": 63,
           "posten_foto": 1,
-          "voertuigen": 349,
-          "voertuigen_foto": 37
+          "voertuigen": 366,
+          "voertuigen_foto": 45
         },
         {
           "regio": "Oost-Vlaanderen Zone - Meetjesland",
