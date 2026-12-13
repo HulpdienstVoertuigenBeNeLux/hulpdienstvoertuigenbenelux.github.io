@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 838
+        "aantal": 836
     },
     {
         "afkorting": "DAT",
@@ -17,7 +17,7 @@
     {
         "afkorting": "PM",
         "type": "Personeel/materieelvoertuig",
-        "aantal": 145
+        "aantal": 143
     },
     {
         "afkorting": "PMT",
@@ -32,7 +32,7 @@
     {
         "afkorting": "BRV-M",
         "type": "Brandweervaartuig middel",
-        "aantal": 70
+        "aantal": 72
     },
     {
         "afkorting": "BRV-G",
@@ -62,7 +62,7 @@
     {
         "afkorting": "OR",
         "type": "Oppervlakte reddingsteam voertuig",
-        "aantal": 44
+        "aantal": 46
     },
     {
         "afkorting": "WO",
@@ -107,7 +107,7 @@
     {
         "afkorting": "GS",
         "type": "Gevaarlijke stoffen voertuig",
-        "aantal": 8
+        "aantal": 10
     },
     {
         "afkorting": "GSA",
@@ -117,7 +117,7 @@
     {
         "afkorting": "GSH",
         "type": "Gevaarlijke stoffen haakarmbak",
-        "aantal": 15
+        "aantal": 14
     },
     {
         "afkorting": "GSH-PBM",
@@ -167,7 +167,7 @@
     {
         "afkorting": "VK-GS",
         "type": "Verkenningsvoertuig IBGS",
-        "aantal": 78
+        "aantal": 77
     },
     {
         "afkorting": "OG",
@@ -177,7 +177,7 @@
     {
         "afkorting": "TS",
         "type": "Tankautospuit",
-        "aantal": 1148
+        "aantal": 1149
     },
     {
         "afkorting": "TST",
@@ -327,7 +327,7 @@
     {
         "afkorting": "PBA",
         "type": "Poederblusaanhanger",
-        "aantal": 16
+        "aantal": 15
     },
     {
         "afkorting": "PBH",
@@ -392,7 +392,7 @@
     {
         "afkorting": "MSA",
         "type": "Motorspuitaanhanger",
-        "aantal": 109
+        "aantal": 110
     },
     {
         "afkorting": "SL-KW",
@@ -422,12 +422,12 @@
     {
         "afkorting": "DPA-GW",
         "type": "Dompelpompaanhanger grootschalige watervoorziening",
-        "aantal": 19
+        "aantal": 18
     },
     {
         "afkorting": "DPH-GW",
         "type": "Dompelpomphaakarmbak grootschalige watervoorziening",
-        "aantal": 80
+        "aantal": 79
     },
     {
         "afkorting": "SL-GW",
@@ -552,7 +552,7 @@
     {
         "afkorting": "HVH",
         "type": "Hulpverleningshaakarmbak",
-        "aantal": 18
+        "aantal": 16
     },
     {
         "afkorting": "HVT",
@@ -672,7 +672,7 @@
     {
         "afkorting": "BSA",
         "type": "Brandstoftankaanhanger",
-        "aantal": 13
+        "aantal": 14
     },
     {
         "afkorting": "BSH",
@@ -752,7 +752,7 @@
     {
         "afkorting": "LOH",
         "type": "Logistiek haakarmbak",
-        "aantal": 23
+        "aantal": 22
     },
     {
         "afkorting": "LOH-KR",
@@ -907,7 +907,7 @@
     {
         "afkorting": "COH-MU",
         "type": "Commando haakarmbak multidisciplinair",
-        "aantal": 18
+        "aantal": 17
     },
     {
         "afkorting": "VD-MOP",
@@ -1352,7 +1352,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 151
+        "aantal": 152
     },
     {
         "afkorting": "BMH-OTO",
