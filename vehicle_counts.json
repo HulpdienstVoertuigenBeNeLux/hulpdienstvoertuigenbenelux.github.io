@@ -327,7 +327,7 @@
     {
         "afkorting": "PBA",
         "type": "Poederblusaanhanger",
-        "aantal": 16
+        "aantal": 17
     },
     {
         "afkorting": "PBH",
@@ -482,7 +482,7 @@
     {
         "afkorting": "WKA-TPB",
         "type": "Waterkanonaanhanger tankputbrandbestrijding",
-        "aantal": 5
+        "aantal": 6
     },
     {
         "afkorting": "VNA",
@@ -497,7 +497,7 @@
     {
         "afkorting": "WT",
         "type": "Watertankwagen",
-        "aantal": 77
+        "aantal": 81
     },
     {
         "afkorting": "WTT",
