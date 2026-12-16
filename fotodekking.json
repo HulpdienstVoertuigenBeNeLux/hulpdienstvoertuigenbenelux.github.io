@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-15T23:37:05+00:00",
+  "bijgewerkt": "2026-12-16T11:51:30+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2605,
         "posten_foto": 504,
         "voertuigen": 13586,
-        "voertuigen_foto": 4989
+        "voertuigen_foto": 4990
       },
       "regios": [
         {
@@ -72,7 +72,7 @@
           "posten": 143,
           "posten_foto": 42,
           "voertuigen": 749,
-          "voertuigen_foto": 351
+          "voertuigen_foto": 352
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
@@ -390,8 +390,8 @@
       "totaal": {
         "posten": 1519,
         "posten_foto": 61,
-        "voertuigen": 8629,
-        "voertuigen_foto": 1036
+        "voertuigen": 8631,
+        "voertuigen_foto": 1040
       },
       "regios": [
         {
@@ -433,8 +433,8 @@
           "regio": "Brussel Zone - Brussel",
           "posten": 65,
           "posten_foto": 0,
-          "voertuigen": 398,
-          "voertuigen_foto": 14
+          "voertuigen": 399,
+          "voertuigen_foto": 15
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Centre",
@@ -546,7 +546,7 @@
           "posten": 26,
           "posten_foto": 1,
           "voertuigen": 92,
-          "voertuigen_foto": 6
+          "voertuigen_foto": 7
         },
         {
           "regio": "Oost-Vlaanderen Zone - Centrum",
@@ -601,8 +601,8 @@
           "regio": "Vlaams-Brabant Zone - West",
           "posten": 64,
           "posten_foto": 0,
-          "voertuigen": 332,
-          "voertuigen_foto": 31
+          "voertuigen": 333,
+          "voertuigen_foto": 33
         },
         {
           "regio": "Waals-Brabant Zone - Brabant-Wallon",
