@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 836
+        "aantal": 837
     },
     {
         "afkorting": "DAT",
@@ -262,7 +262,7 @@
     {
         "afkorting": "SI",
         "type": "Snel inzetbaar voertuig",
-        "aantal": 22
+        "aantal": 20
     },
     {
         "afkorting": "BM-BBM",
@@ -327,7 +327,7 @@
     {
         "afkorting": "PBA",
         "type": "Poederblusaanhanger",
-        "aantal": 15
+        "aantal": 16
     },
     {
         "afkorting": "PBH",
@@ -682,7 +682,7 @@
     {
         "afkorting": "GM",
         "type": "Gereedschap/materieelvoertuig",
-        "aantal": 131
+        "aantal": 132
     },
     {
         "afkorting": "GMT",
@@ -762,7 +762,7 @@
     {
         "afkorting": "LOH-O",
         "type": "Logistiek haakarmbak open uitvoering",
-        "aantal": 28
+        "aantal": 29
     },
     {
         "afkorting": "LO-ICT",
@@ -1302,7 +1302,7 @@
     {
         "afkorting": "SLH-BB",
         "type": "Slangenhaakarmbak bedrijfsbrandweer",
-        "aantal": 1
+        "aantal": 2
     },
     {
         "afkorting": "SVH-BB",
@@ -1320,9 +1320,14 @@
         "aantal": 3
     },
     {
+        "afkorting": "MSA-BB",
+        "type": "Motorspuitaanhanger bedrijfsbrandweer",
+        "aantal": 2
+    },
+    {
         "afkorting": "SI-BB",
         "type": "Snel inzetbaar voertuig bedrijfsbrandweer",
-        "aantal": 2
+        "aantal": 4
     },
     {
         "afkorting": "LO-BB",
