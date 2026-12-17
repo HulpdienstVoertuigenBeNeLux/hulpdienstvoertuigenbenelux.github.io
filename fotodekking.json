@@ -1,13 +1,13 @@
 {
-  "bijgewerkt": "2026-12-16T21:18:15+00:00",
+  "bijgewerkt": "2026-12-17T01:51:48+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
-        "posten": 2605,
+        "posten": 2614,
         "posten_foto": 509,
-        "voertuigen": 13592,
+        "voertuigen": 13588,
         "voertuigen_foto": 5014
       },
       "regios": [
@@ -15,7 +15,7 @@
           "regio": "1 - Groningen (VRG)",
           "posten": 88,
           "posten_foto": 15,
-          "voertuigen": 455,
+          "voertuigen": 456,
           "voertuigen_foto": 146
         },
         {
@@ -118,9 +118,9 @@
         },
         {
           "regio": "16 - Hollands Midden (VRHM)",
-          "posten": 84,
+          "posten": 93,
           "posten_foto": 21,
-          "voertuigen": 461,
+          "voertuigen": 456,
           "voertuigen_foto": 298
         },
         {
