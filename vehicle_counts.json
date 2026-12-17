@@ -32,7 +32,7 @@
     {
         "afkorting": "BRV-M",
         "type": "Brandweervaartuig middel",
-        "aantal": 73
+        "aantal": 72
     },
     {
         "afkorting": "BRV-G",
@@ -392,7 +392,7 @@
     {
         "afkorting": "MSA",
         "type": "Motorspuitaanhanger",
-        "aantal": 110
+        "aantal": 111
     },
     {
         "afkorting": "SL-KW",
@@ -455,6 +455,11 @@
         "aantal": 4
     },
     {
+        "afkorting": "MSA-TPB",
+        "type": "Motorspuit/boosterpompaanhanger tankputbrandbestrijding",
+        "aantal": 1
+    },
+    {
         "afkorting": "MSH-TPB",
         "type": "Motorspuit/boosterpomphaakarmbak tankputbrandbestrijding",
         "aantal": 7
@@ -482,7 +487,7 @@
     {
         "afkorting": "WKA-TPB",
         "type": "Waterkanonaanhanger tankputbrandbestrijding",
-        "aantal": 6
+        "aantal": 7
     },
     {
         "afkorting": "VNA",
@@ -497,7 +502,7 @@
     {
         "afkorting": "WT",
         "type": "Watertankwagen",
-        "aantal": 81
+        "aantal": 82
     },
     {
         "afkorting": "WTT",
@@ -1357,7 +1362,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 154
+        "aantal": 155
     },
     {
         "afkorting": "BMH-OTO",
