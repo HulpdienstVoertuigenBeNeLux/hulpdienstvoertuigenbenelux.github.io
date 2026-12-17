@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2026-12-17T17:59:30+00:00",
+  "bijgewerkt": "2026-12-17T22:22:17+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
         "posten": 2614,
-        "posten_foto": 546,
+        "posten_foto": 547,
         "voertuigen": 13593,
-        "voertuigen_foto": 5213
+        "voertuigen_foto": 5214
       },
       "regios": [
         {
@@ -21,7 +21,7 @@
         {
           "regio": "2 - Fryslân (VRF)",
           "posten": 155,
-          "posten_foto": 29,
+          "posten_foto": 30,
           "voertuigen": 571,
           "voertuigen_foto": 162
         },
@@ -93,7 +93,7 @@
           "posten": 70,
           "posten_foto": 8,
           "voertuigen": 508,
-          "voertuigen_foto": 234
+          "voertuigen_foto": 235
         },
         {
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
@@ -388,10 +388,10 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1528,
-        "posten_foto": 62,
-        "voertuigen": 8681,
-        "voertuigen_foto": 1089
+        "posten": 1529,
+        "posten_foto": 63,
+        "voertuigen": 8694,
+        "voertuigen_foto": 1126
       },
       "regios": [
         {
@@ -412,8 +412,8 @@
           "regio": "Antwerpen Zone - Rand",
           "posten": 55,
           "posten_foto": 2,
-          "voertuigen": 706,
-          "voertuigen_foto": 39
+          "voertuigen": 705,
+          "voertuigen_foto": 52
         },
         {
           "regio": "Antwerpen Zone - Rivierenland",
@@ -601,8 +601,8 @@
           "regio": "Vlaams-Brabant Zone - West",
           "posten": 64,
           "posten_foto": 0,
-          "voertuigen": 333,
-          "voertuigen_foto": 33
+          "voertuigen": 338,
+          "voertuigen_foto": 46
         },
         {
           "regio": "Waals-Brabant Zone - Brabant-Wallon",
@@ -634,10 +634,10 @@
         },
         {
           "regio": "West-Vlaanderen Zone - Westhoek",
-          "posten": 79,
-          "posten_foto": 5,
-          "voertuigen": 324,
-          "voertuigen_foto": 84
+          "posten": 80,
+          "posten_foto": 6,
+          "voertuigen": 333,
+          "voertuigen_foto": 95
         },
         {
           "regio": "(geen regio)",
