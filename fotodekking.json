@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-17T22:22:17+00:00",
+  "bijgewerkt": "2026-12-18T13:10:14+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,7 +7,7 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 547,
-        "voertuigen": 13593,
+        "voertuigen": 13592,
         "voertuigen_foto": 5214
       },
       "regios": [
@@ -155,7 +155,7 @@
           "regio": "21 - Brabant-Noord (VRBN)",
           "posten": 78,
           "posten_foto": 22,
-          "voertuigen": 364,
+          "voertuigen": 363,
           "voertuigen_foto": 113
         },
         {
