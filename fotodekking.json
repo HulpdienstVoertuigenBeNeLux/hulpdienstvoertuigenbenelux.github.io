@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-18T13:10:14+00:00",
+  "bijgewerkt": "2026-12-18T19:55:55+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 547,
-        "voertuigen": 13592,
-        "voertuigen_foto": 5214
+        "voertuigen": 13593,
+        "voertuigen_foto": 5213
       },
       "regios": [
         {
@@ -170,7 +170,7 @@
           "posten": 77,
           "posten_foto": 19,
           "voertuigen": 382,
-          "voertuigen_foto": 151
+          "voertuigen_foto": 150
         },
         {
           "regio": "24 - Zuid-Limburg (VRZL)",
@@ -379,7 +379,7 @@
           "regio": "(geen regio)",
           "posten": 6,
           "posten_foto": 0,
-          "voertuigen": 50,
+          "voertuigen": 51,
           "voertuigen_foto": 20
         }
       ]
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1529,
-        "posten_foto": 63,
-        "voertuigen": 8694,
-        "voertuigen_foto": 1126
+        "posten_foto": 65,
+        "voertuigen": 8696,
+        "voertuigen_foto": 1168
       },
       "regios": [
         {
@@ -413,7 +413,7 @@
           "posten": 55,
           "posten_foto": 2,
           "voertuigen": 705,
-          "voertuigen_foto": 52
+          "voertuigen_foto": 50
         },
         {
           "regio": "Antwerpen Zone - Rivierenland",
@@ -474,16 +474,16 @@
         {
           "regio": "Limburg Zone - Zuid-West",
           "posten": 46,
-          "posten_foto": 4,
-          "voertuigen": 285,
-          "voertuigen_foto": 51
+          "posten_foto": 5,
+          "voertuigen": 287,
+          "voertuigen_foto": 87
         },
         {
           "regio": "Luik Zone - DG",
           "posten": 23,
-          "posten_foto": 3,
+          "posten_foto": 4,
           "voertuigen": 122,
-          "voertuigen_foto": 35
+          "voertuigen_foto": 43
         },
         {
           "regio": "Luik Zone - Hemeco",
