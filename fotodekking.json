@@ -1,20 +1,20 @@
 {
-  "bijgewerkt": "2026-12-19T00:47:56+00:00",
+  "bijgewerkt": "2026-12-19T17:13:59+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
-        "posten": 2614,
-        "posten_foto": 547,
-        "voertuigen": 13591,
-        "voertuigen_foto": 5213
+        "posten": 2613,
+        "posten_foto": 548,
+        "voertuigen": 13595,
+        "voertuigen_foto": 5226
       },
       "regios": [
         {
           "regio": "1 - Groningen (VRG)",
           "posten": 88,
-          "posten_foto": 15,
+          "posten_foto": 17,
           "voertuigen": 456,
           "voertuigen_foto": 147
         },
@@ -97,7 +97,7 @@
         },
         {
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
-          "posten": 61,
+          "posten": 60,
           "posten_foto": 13,
           "voertuigen": 399,
           "voertuigen_foto": 167
@@ -120,22 +120,22 @@
           "regio": "16 - Hollands Midden (VRHM)",
           "posten": 93,
           "posten_foto": 21,
-          "voertuigen": 457,
-          "voertuigen_foto": 300
+          "voertuigen": 459,
+          "voertuigen_foto": 301
         },
         {
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
           "posten": 153,
           "posten_foto": 37,
           "voertuigen": 1108,
-          "voertuigen_foto": 482
+          "voertuigen_foto": 483
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
           "posten": 69,
           "posten_foto": 18,
-          "voertuigen": 394,
-          "voertuigen_foto": 175
+          "voertuigen": 395,
+          "voertuigen_foto": 185
         },
         {
           "regio": "19 - Zeeland (VRZ)",
@@ -196,7 +196,7 @@
         {
           "regio": "28 - Defensie",
           "posten": 19,
-          "posten_foto": 2,
+          "posten_foto": 1,
           "voertuigen": 188,
           "voertuigen_foto": 114
         },
@@ -379,8 +379,8 @@
           "regio": "(geen regio)",
           "posten": 6,
           "posten_foto": 0,
-          "voertuigen": 50,
-          "voertuigen_foto": 20
+          "voertuigen": 51,
+          "voertuigen_foto": 21
         }
       ]
     },
