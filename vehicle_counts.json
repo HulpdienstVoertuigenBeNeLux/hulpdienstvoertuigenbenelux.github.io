@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 837
+        "aantal": 833
     },
     {
         "afkorting": "DAT",
@@ -12,17 +12,17 @@
     {
         "afkorting": "DB",
         "type": "Dienstbus",
-        "aantal": 718
+        "aantal": 714
     },
     {
         "afkorting": "PM",
         "type": "Personeel/materieelvoertuig",
-        "aantal": 143
+        "aantal": 142
     },
     {
         "afkorting": "PMT",
         "type": "Personeel/materieelvoertuig terreinvaardig",
-        "aantal": 14
+        "aantal": 15
     },
     {
         "afkorting": "BRV-K",
@@ -687,12 +687,12 @@
     {
         "afkorting": "GM",
         "type": "Gereedschap/materieelvoertuig",
-        "aantal": 132
+        "aantal": 140
     },
     {
         "afkorting": "GMT",
         "type": "Gereedschap/materieelvoertuig terreinvaardig",
-        "aantal": 4
+        "aantal": 3
     },
     {
         "afkorting": "GMH",
@@ -702,7 +702,7 @@
     {
         "afkorting": "TK-K",
         "type": "Trekker klein",
-        "aantal": 6
+        "aantal": 7
     },
     {
         "afkorting": "TK-G",
@@ -802,12 +802,7 @@
     {
         "afkorting": "BM-TES",
         "type": "Test eenheid",
-        "aantal": 6
-    },
-    {
-        "afkorting": "BM-TES",
-        "type": "Dienstauto",
-        "aantal": 7
+        "aantal": 13
     },
     {
         "afkorting": "VK",
@@ -1387,12 +1382,7 @@
     {
         "afkorting": "VC",
         "type": "Verbindingscommandowagen",
-        "aantal": 3
-    },
-    {
-        "afkorting": "VC",
-        "type": "Verbindingscommando voertuig",
-        "aantal": 1
+        "aantal": 4
     },
     {
         "afkorting": "CAH-BH",
