@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-18T19:55:55+00:00",
+  "bijgewerkt": "2026-12-19T00:47:56+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,7 +7,7 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 547,
-        "voertuigen": 13593,
+        "voertuigen": 13591,
         "voertuigen_foto": 5213
       },
       "regios": [
@@ -106,7 +106,7 @@
           "regio": "14 - Gooi en Vechtstreek (VRGV)",
           "posten": 33,
           "posten_foto": 14,
-          "voertuigen": 178,
+          "voertuigen": 176,
           "voertuigen_foto": 108
         },
         {
@@ -127,7 +127,7 @@
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
           "posten": 153,
           "posten_foto": 37,
-          "voertuigen": 1107,
+          "voertuigen": 1108,
           "voertuigen_foto": 482
         },
         {
@@ -379,7 +379,7 @@
           "regio": "(geen regio)",
           "posten": 6,
           "posten_foto": 0,
-          "voertuigen": 51,
+          "voertuigen": 50,
           "voertuigen_foto": 20
         }
       ]
@@ -654,16 +654,16 @@
       "totaal": {
         "posten": 200,
         "posten_foto": 5,
-        "voertuigen": 1278,
-        "voertuigen_foto": 150
+        "voertuigen": 1288,
+        "voertuigen_foto": 151
       },
       "regios": [
         {
           "regio": "Central Rescue Zone",
           "posten": 58,
           "posten_foto": 0,
-          "voertuigen": 526,
-          "voertuigen_foto": 70
+          "voertuigen": 536,
+          "voertuigen_foto": 71
         },
         {
           "regio": "Eastern Rescue Zone",
