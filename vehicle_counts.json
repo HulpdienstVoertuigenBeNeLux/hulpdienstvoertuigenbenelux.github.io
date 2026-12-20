@@ -752,7 +752,7 @@
     {
         "afkorting": "LOA",
         "type": "Logistiek aanhanger",
-        "aantal": 29
+        "aantal": 30
     },
     {
         "afkorting": "LOH",
@@ -767,7 +767,7 @@
     {
         "afkorting": "LOH-O",
         "type": "Logistiek haakarmbak open uitvoering",
-        "aantal": 29
+        "aantal": 30
     },
     {
         "afkorting": "LO-ICT",
@@ -1267,7 +1267,7 @@
     {
         "afkorting": "PM-BB",
         "type": "Personeel/materieelvoertuig bedrijfsbrandweer",
-        "aantal": 12
+        "aantal": 13
     },
     {
         "afkorting": "GS-BB",
@@ -1357,7 +1357,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 155
+        "aantal": 156
     },
     {
         "afkorting": "BMH-OTO",
