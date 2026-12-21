@@ -2366,5 +2366,21 @@
     {
         "afkorting": "PL-ICB",
         "type": "Ploegleider incidentbestrijding"
+    },
+    {
+        "afkorting": "ASH-ICB",
+        "type": "Asbreuk haakarmbak Incidentenbestrijding"
+    },
+    {
+        "afkorting": "DB-ICB",
+        "type": "Dienstbus incidentenbestrijding"
+    },
+    {
+        "afkorting": "DA-ICB",
+        "type": "Dienstauto incidentbestrijding"
+    },
+    {
+        "afkorting": "LO-ICB",
+        "type": "Logistiekvoertuig Incidentenbestrijding"
     }
 ]
