@@ -2,7 +2,7 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 833
+        "aantal": 832
     },
     {
         "afkorting": "DAT",
@@ -12,7 +12,7 @@
     {
         "afkorting": "DB",
         "type": "Dienstbus",
-        "aantal": 714
+        "aantal": 715
     },
     {
         "afkorting": "PM",
@@ -367,7 +367,7 @@
     {
         "afkorting": "SVA",
         "type": "Schuimvormend middel aanhanger",
-        "aantal": 3
+        "aantal": 2
     },
     {
         "afkorting": "SVH",
@@ -522,7 +522,7 @@
     {
         "afkorting": "WTA-G",
         "type": "Watertankaanhanger groot",
-        "aantal": 2
+        "aantal": 3
     },
     {
         "afkorting": "WTH-G",
@@ -572,7 +572,7 @@
     {
         "afkorting": "ON-HV",
         "type": "Ondersteuningsteam hulpverlening",
-        "aantal": 6
+        "aantal": 5
     },
     {
         "afkorting": "BMA-SOB",
@@ -742,7 +742,7 @@
     {
         "afkorting": "LO",
         "type": "Logistiek voertuig",
-        "aantal": 111
+        "aantal": 109
     },
     {
         "afkorting": "LO-KR",
