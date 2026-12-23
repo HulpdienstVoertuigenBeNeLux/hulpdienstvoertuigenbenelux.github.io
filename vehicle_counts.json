@@ -807,7 +807,7 @@
     {
         "afkorting": "BM-TES",
         "type": "Test eenheid",
-        "aantal": 13
+        "aantal": 12
     },
     {
         "afkorting": "VK",
@@ -862,7 +862,7 @@
     {
         "afkorting": "VZA",
         "type": "Verzorgingsaanhanger",
-        "aantal": 4
+        "aantal": 5
     },
     {
         "afkorting": "VZH",
