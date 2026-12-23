@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-23T01:32:58+00:00",
+  "bijgewerkt": "2026-12-23T10:38:52+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,7 +7,7 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 551,
-        "voertuigen": 13598,
+        "voertuigen": 13599,
         "voertuigen_foto": 5359
       },
       "regios": [
@@ -106,7 +106,7 @@
           "regio": "14 - Gooi en Vechtstreek (VRGV)",
           "posten": 33,
           "posten_foto": 14,
-          "voertuigen": 175,
+          "voertuigen": 176,
           "voertuigen_foto": 107
         },
         {
@@ -388,7 +388,7 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1843,
+        "posten": 1842,
         "posten_foto": 77,
         "voertuigen": 9342,
         "voertuigen_foto": 1610
@@ -613,7 +613,7 @@
         },
         {
           "regio": "West-Vlaanderen Zone - 1",
-          "posten": 150,
+          "posten": 149,
           "posten_foto": 0,
           "voertuigen": 470,
           "voertuigen_foto": 44
