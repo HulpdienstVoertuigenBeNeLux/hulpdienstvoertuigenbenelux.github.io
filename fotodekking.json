@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-22T19:32:23+00:00",
+  "bijgewerkt": "2026-12-23T01:32:58+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 551,
-        "voertuigen": 13597,
-        "voertuigen_foto": 5362
+        "voertuigen": 13598,
+        "voertuigen_foto": 5359
       },
       "regios": [
         {
@@ -50,8 +50,8 @@
           "regio": "6 - Noord- en Oost-Gelderland (VNOG)",
           "posten": 105,
           "posten_foto": 19,
-          "voertuigen": 556,
-          "voertuigen_foto": 236
+          "voertuigen": 555,
+          "voertuigen_foto": 234
         },
         {
           "regio": "7 - Gelderland-Midden (VGGM)",
@@ -125,7 +125,7 @@
         },
         {
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
-          "posten": 153,
+          "posten": 152,
           "posten_foto": 37,
           "voertuigen": 1108,
           "voertuigen_foto": 493
@@ -139,10 +139,10 @@
         },
         {
           "regio": "19 - Zeeland (VRZ)",
-          "posten": 141,
+          "posten": 142,
           "posten_foto": 61,
-          "voertuigen": 547,
-          "voertuigen_foto": 280
+          "voertuigen": 549,
+          "voertuigen_foto": 279
         },
         {
           "regio": "20 - Midden en West-Brabant (VRMWB)",
@@ -390,7 +390,7 @@
       "totaal": {
         "posten": 1843,
         "posten_foto": 77,
-        "voertuigen": 9346,
+        "voertuigen": 9342,
         "voertuigen_foto": 1610
       },
       "regios": [
@@ -412,7 +412,7 @@
           "regio": "Antwerpen Zone - Rand",
           "posten": 69,
           "posten_foto": 3,
-          "voertuigen": 734,
+          "voertuigen": 735,
           "voertuigen_foto": 68
         },
         {
@@ -601,7 +601,7 @@
           "regio": "Vlaams-Brabant Zone - West",
           "posten": 79,
           "posten_foto": 0,
-          "voertuigen": 359,
+          "voertuigen": 356,
           "voertuigen_foto": 48
         },
         {
@@ -615,7 +615,7 @@
           "regio": "West-Vlaanderen Zone - 1",
           "posten": 150,
           "posten_foto": 0,
-          "voertuigen": 472,
+          "voertuigen": 470,
           "voertuigen_foto": 44
         },
         {
