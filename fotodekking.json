@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-23T10:38:52+00:00",
+  "bijgewerkt": "2026-12-23T19:13:08+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2614,
         "posten_foto": 551,
         "voertuigen": 13599,
-        "voertuigen_foto": 5359
+        "voertuigen_foto": 5360
       },
       "regios": [
         {
@@ -16,7 +16,7 @@
           "posten": 88,
           "posten_foto": 19,
           "voertuigen": 456,
-          "voertuigen_foto": 150
+          "voertuigen_foto": 151
         },
         {
           "regio": "2 - Fryslân (VRF)",
@@ -79,7 +79,7 @@
           "posten": 121,
           "posten_foto": 17,
           "voertuigen": 485,
-          "voertuigen_foto": 137
+          "voertuigen_foto": 136
         },
         {
           "regio": "11 - Zaanstreek-Waterland (VRZW)",
@@ -135,7 +135,7 @@
           "posten": 70,
           "posten_foto": 18,
           "voertuigen": 398,
-          "voertuigen_foto": 266
+          "voertuigen_foto": 267
         },
         {
           "regio": "19 - Zeeland (VRZ)",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1842,
-        "posten_foto": 77,
-        "voertuigen": 9342,
-        "voertuigen_foto": 1610
+        "posten_foto": 78,
+        "voertuigen": 9346,
+        "voertuigen_foto": 1635
       },
       "regios": [
         {
@@ -411,9 +411,9 @@
         {
           "regio": "Antwerpen Zone - Rand",
           "posten": 69,
-          "posten_foto": 3,
-          "voertuigen": 735,
-          "voertuigen_foto": 68
+          "posten_foto": 4,
+          "voertuigen": 738,
+          "voertuigen_foto": 82
         },
         {
           "regio": "Antwerpen Zone - Rivierenland",
@@ -503,8 +503,8 @@
           "regio": "Luik Zone - IILE-SRI",
           "posten": 67,
           "posten_foto": 0,
-          "voertuigen": 483,
-          "voertuigen_foto": 23
+          "voertuigen": 484,
+          "voertuigen_foto": 33
         },
         {
           "regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
@@ -602,7 +602,7 @@
           "posten": 79,
           "posten_foto": 0,
           "voertuigen": 356,
-          "voertuigen_foto": 48
+          "voertuigen_foto": 49
         },
         {
           "regio": "Waals-Brabant Zone - Brabant-Wallon",
