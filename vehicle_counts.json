@@ -22,7 +22,7 @@
     {
         "afkorting": "PMT",
         "type": "Personeel/materieelvoertuig terreinvaardig",
-        "aantal": 15
+        "aantal": 16
     },
     {
         "afkorting": "BRV-K",
@@ -177,7 +177,7 @@
     {
         "afkorting": "TS",
         "type": "Tankautospuit",
-        "aantal": 1148
+        "aantal": 1149
     },
     {
         "afkorting": "TST",
@@ -232,7 +232,7 @@
     {
         "afkorting": "TST-NB",
         "type": "Tankautospuit terreinvaardig natuurbrandbestrijding",
-        "aantal": 153
+        "aantal": 152
     },
     {
         "afkorting": "VKT-NB",
@@ -253,6 +253,11 @@
         "afkorting": "HW",
         "type": "Hoogwerker",
         "aantal": 98
+    },
+    {
+        "afkorting": "AS",
+        "type": "Autospuit",
+        "aantal": 1
     },
     {
         "afkorting": "AS-IB",
