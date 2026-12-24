@@ -572,7 +572,7 @@
     {
         "afkorting": "HV-KR",
         "type": "Hulpverleningsvoertuig met kraan",
-        "aantal": 46
+        "aantal": 47
     },
     {
         "afkorting": "ON-HV",
@@ -722,7 +722,7 @@
     {
         "afkorting": "HA-KR",
         "type": "Haakarmvoertuig met kraan",
-        "aantal": 32
+        "aantal": 31
     },
     {
         "afkorting": "HAT",
@@ -785,9 +785,14 @@
         "aantal": 13
     },
     {
+        "afkorting": "MFT",
+        "type": "Multifunctioneel voertuig Terreinvaardig",
+        "aantal": 1
+    },
+    {
         "afkorting": "MFT-VER",
         "type": "Multifunctioneel voertuig terreinvaardig verreiker",
-        "aantal": 12
+        "aantal": 11
     },
     {
         "afkorting": "QR",
