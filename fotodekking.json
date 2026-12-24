@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-23T19:13:08+00:00",
+  "bijgewerkt": "2026-12-24T01:39:23+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2614,
         "posten_foto": 551,
         "voertuigen": 13599,
-        "voertuigen_foto": 5360
+        "voertuigen_foto": 5364
       },
       "regios": [
         {
@@ -51,7 +51,7 @@
           "posten": 105,
           "posten_foto": 19,
           "voertuigen": 555,
-          "voertuigen_foto": 234
+          "voertuigen_foto": 237
         },
         {
           "regio": "7 - Gelderland-Midden (VGGM)",
@@ -170,7 +170,7 @@
           "posten": 77,
           "posten_foto": 19,
           "voertuigen": 381,
-          "voertuigen_foto": 150
+          "voertuigen_foto": 151
         },
         {
           "regio": "24 - Zuid-Limburg (VRZL)",
@@ -390,8 +390,8 @@
       "totaal": {
         "posten": 1842,
         "posten_foto": 78,
-        "voertuigen": 9346,
-        "voertuigen_foto": 1635
+        "voertuigen": 9325,
+        "voertuigen_foto": 1636
       },
       "regios": [
         {
@@ -412,14 +412,14 @@
           "regio": "Antwerpen Zone - Rand",
           "posten": 69,
           "posten_foto": 4,
-          "voertuigen": 738,
+          "voertuigen": 736,
           "voertuigen_foto": 82
         },
         {
           "regio": "Antwerpen Zone - Rivierenland",
           "posten": 62,
           "posten_foto": 3,
-          "voertuigen": 384,
+          "voertuigen": 381,
           "voertuigen_foto": 43
         },
         {
@@ -440,7 +440,7 @@
           "regio": "Henegouwen Zone - Hainaut-Centre",
           "posten": 77,
           "posten_foto": 5,
-          "voertuigen": 335,
+          "voertuigen": 330,
           "voertuigen_foto": 66
         },
         {
@@ -461,7 +461,7 @@
           "regio": "Limburg Zone - Noord",
           "posten": 32,
           "posten_foto": 4,
-          "voertuigen": 139,
+          "voertuigen": 138,
           "voertuigen_foto": 52
         },
         {
@@ -510,7 +510,7 @@
           "regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
           "posten": 34,
           "posten_foto": 2,
-          "voertuigen": 192,
+          "voertuigen": 186,
           "voertuigen_foto": 59
         },
         {
@@ -531,7 +531,7 @@
           "regio": "Namen Zone - Dinaphi",
           "posten": 38,
           "posten_foto": 2,
-          "voertuigen": 168,
+          "voertuigen": 166,
           "voertuigen_foto": 20
         },
         {
@@ -553,7 +553,7 @@
           "posten": 78,
           "posten_foto": 1,
           "voertuigen": 391,
-          "voertuigen_foto": 53
+          "voertuigen_foto": 54
         },
         {
           "regio": "Oost-Vlaanderen Zone - Meetjesland",
@@ -594,7 +594,7 @@
           "regio": "Vlaams-Brabant Zone - Oost",
           "posten": 74,
           "posten_foto": 0,
-          "voertuigen": 352,
+          "voertuigen": 350,
           "voertuigen_foto": 39
         },
         {
