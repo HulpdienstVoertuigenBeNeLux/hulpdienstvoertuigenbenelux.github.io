@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-24T10:47:09+00:00",
+  "bijgewerkt": "2026-12-24T19:04:32+00:00",
   "landen": [
     {
       "code": "NL",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1842,
-        "posten_foto": 78,
-        "voertuigen": 9325,
-        "voertuigen_foto": 1636
+        "posten_foto": 81,
+        "voertuigen": 9334,
+        "voertuigen_foto": 1661
       },
       "regios": [
         {
@@ -481,9 +481,9 @@
         {
           "regio": "Luik Zone - DG",
           "posten": 29,
-          "posten_foto": 4,
-          "voertuigen": 136,
-          "voertuigen_foto": 47
+          "posten_foto": 7,
+          "voertuigen": 145,
+          "voertuigen_foto": 72
         },
         {
           "regio": "Luik Zone - Hemeco",
