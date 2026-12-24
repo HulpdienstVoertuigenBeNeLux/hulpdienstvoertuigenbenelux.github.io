@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-24T01:39:23+00:00",
+  "bijgewerkt": "2026-12-24T10:47:09+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,7 +7,7 @@
       "totaal": {
         "posten": 2614,
         "posten_foto": 551,
-        "voertuigen": 13599,
+        "voertuigen": 13598,
         "voertuigen_foto": 5364
       },
       "regios": [
@@ -29,7 +29,7 @@
           "regio": "3 - Drenthe (VRD)",
           "posten": 87,
           "posten_foto": 18,
-          "voertuigen": 359,
+          "voertuigen": 358,
           "voertuigen_foto": 140
         },
         {
@@ -121,7 +121,7 @@
           "posten": 93,
           "posten_foto": 21,
           "voertuigen": 459,
-          "voertuigen_foto": 301
+          "voertuigen_foto": 302
         },
         {
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
@@ -177,7 +177,7 @@
           "posten": 54,
           "posten_foto": 12,
           "voertuigen": 379,
-          "voertuigen_foto": 136
+          "voertuigen_foto": 135
         },
         {
           "regio": "25 - Flevoland (VRFL)",
