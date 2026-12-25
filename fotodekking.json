@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-24T19:04:32+00:00",
+  "bijgewerkt": "2026-12-25T01:31:30+00:00",
   "landen": [
     {
       "code": "NL",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1842,
-        "posten_foto": 81,
+        "posten_foto": 83,
         "voertuigen": 9334,
-        "voertuigen_foto": 1661
+        "voertuigen_foto": 1678
       },
       "regios": [
         {
@@ -483,7 +483,7 @@
           "posten": 29,
           "posten_foto": 7,
           "voertuigen": 145,
-          "voertuigen_foto": 72
+          "voertuigen_foto": 77
         },
         {
           "regio": "Luik Zone - Hemeco",
@@ -537,9 +537,9 @@
         {
           "regio": "Namen Zone - Nage",
           "posten": 33,
-          "posten_foto": 3,
+          "posten_foto": 5,
           "voertuigen": 151,
-          "voertuigen_foto": 21
+          "voertuigen_foto": 33
         },
         {
           "regio": "Namen Zone - Val de Sambre",
