@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-25T01:31:30+00:00",
+  "bijgewerkt": "2026-12-25T10:56:11+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2614,
         "posten_foto": 551,
         "voertuigen": 13598,
-        "voertuigen_foto": 5364
+        "voertuigen_foto": 5365
       },
       "regios": [
         {
@@ -30,7 +30,7 @@
           "posten": 87,
           "posten_foto": 18,
           "voertuigen": 358,
-          "voertuigen_foto": 140
+          "voertuigen_foto": 141
         },
         {
           "regio": "4 - IJsselland (VRIJ)",
@@ -389,7 +389,7 @@
       "naam": "België",
       "totaal": {
         "posten": 1842,
-        "posten_foto": 83,
+        "posten_foto": 84,
         "voertuigen": 9334,
         "voertuigen_foto": 1678
       },
@@ -635,7 +635,7 @@
         {
           "regio": "West-Vlaanderen Zone - Westhoek",
           "posten": 89,
-          "posten_foto": 6,
+          "posten_foto": 7,
           "voertuigen": 356,
           "voertuigen_foto": 108
         },
