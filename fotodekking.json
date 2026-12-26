@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-25T10:56:11+00:00",
+  "bijgewerkt": "2026-12-26T01:28:07+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2614,
         "posten_foto": 551,
         "voertuigen": 13598,
-        "voertuigen_foto": 5365
+        "voertuigen_foto": 5371
       },
       "regios": [
         {
@@ -156,7 +156,7 @@
           "posten": 78,
           "posten_foto": 22,
           "voertuigen": 363,
-          "voertuigen_foto": 113
+          "voertuigen_foto": 117
         },
         {
           "regio": "22 - Brabant-Zuidoost (VRBZO)",
@@ -170,7 +170,7 @@
           "posten": 77,
           "posten_foto": 19,
           "voertuigen": 381,
-          "voertuigen_foto": 151
+          "voertuigen_foto": 153
         },
         {
           "regio": "24 - Zuid-Limburg (VRZL)",
