@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-26T22:14:21+00:00",
+  "bijgewerkt": "2026-12-27T06:16:10+00:00",
   "landen": [
     {
       "code": "NL",
@@ -388,17 +388,17 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1842,
+        "posten": 1840,
         "posten_foto": 88,
-        "voertuigen": 9341,
+        "voertuigen": 9340,
         "voertuigen_foto": 1742
       },
       "regios": [
         {
           "regio": "Antwerpen Zone - Antwerpen",
-          "posten": 47,
+          "posten": 46,
           "posten_foto": 3,
-          "voertuigen": 260,
+          "voertuigen": 258,
           "voertuigen_foto": 59
         },
         {
@@ -410,9 +410,9 @@
         },
         {
           "regio": "Antwerpen Zone - Rand",
-          "posten": 69,
+          "posten": 68,
           "posten_foto": 4,
-          "voertuigen": 736,
+          "voertuigen": 735,
           "voertuigen_foto": 82
         },
         {
@@ -473,7 +473,7 @@
         },
         {
           "regio": "Limburg Zone - Zuid-West",
-          "posten": 59,
+          "posten": 58,
           "posten_foto": 5,
           "voertuigen": 319,
           "voertuigen_foto": 87
@@ -578,9 +578,9 @@
         },
         {
           "regio": "Oost-Vlaanderen Zone - Waasland",
-          "posten": 39,
+          "posten": 40,
           "posten_foto": 4,
-          "voertuigen": 214,
+          "voertuigen": 216,
           "voertuigen_foto": 71
         },
         {
