@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-27T13:48:09+00:00",
+  "bijgewerkt": "2026-12-27T19:55:51+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2619,
         "posten_foto": 557,
-        "voertuigen": 13664,
-        "voertuigen_foto": 5379
+        "voertuigen": 13665,
+        "voertuigen_foto": 5380
       },
       "regios": [
         {
@@ -36,7 +36,7 @@
           "regio": "4 - IJsselland (VRIJ)",
           "posten": 68,
           "posten_foto": 5,
-          "voertuigen": 394,
+          "voertuigen": 395,
           "voertuigen_foto": 207
         },
         {
@@ -72,7 +72,7 @@
           "posten": 143,
           "posten_foto": 51,
           "voertuigen": 751,
-          "voertuigen_foto": 360
+          "voertuigen_foto": 361
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
@@ -389,9 +389,9 @@
       "naam": "België",
       "totaal": {
         "posten": 1846,
-        "posten_foto": 88,
-        "voertuigen": 9348,
-        "voertuigen_foto": 1742
+        "posten_foto": 89,
+        "voertuigen": 9349,
+        "voertuigen_foto": 1760
       },
       "regios": [
         {
@@ -434,7 +434,7 @@
           "posten": 84,
           "posten_foto": 0,
           "voertuigen": 457,
-          "voertuigen_foto": 52
+          "voertuigen_foto": 53
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Centre",
@@ -462,7 +462,7 @@
           "posten": 32,
           "posten_foto": 4,
           "voertuigen": 138,
-          "voertuigen_foto": 52
+          "voertuigen_foto": 53
         },
         {
           "regio": "Limburg Zone - Oost",
@@ -532,7 +532,7 @@
           "posten": 38,
           "posten_foto": 2,
           "voertuigen": 166,
-          "voertuigen_foto": 20
+          "voertuigen_foto": 21
         },
         {
           "regio": "Namen Zone - Nage",
@@ -565,9 +565,9 @@
         {
           "regio": "Oost-Vlaanderen Zone - Oost",
           "posten": 32,
-          "posten_foto": 0,
-          "voertuigen": 168,
-          "voertuigen_foto": 14
+          "posten_foto": 1,
+          "voertuigen": 170,
+          "voertuigen_foto": 28
         },
         {
           "regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
@@ -615,8 +615,8 @@
           "regio": "West-Vlaanderen Zone - 1",
           "posten": 152,
           "posten_foto": 0,
-          "voertuigen": 470,
-          "voertuigen_foto": 47
+          "voertuigen": 469,
+          "voertuigen_foto": 48
         },
         {
           "regio": "West-Vlaanderen Zone - Fluvia",
