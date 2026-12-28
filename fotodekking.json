@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2026-12-28T01:27:48+00:00",
+  "bijgewerkt": "2026-12-28T22:50:26+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
-        "posten": 2619,
+        "posten": 2620,
         "posten_foto": 560,
-        "voertuigen": 13666,
-        "voertuigen_foto": 5394
+        "voertuigen": 13677,
+        "voertuigen_foto": 5396
       },
       "regios": [
         {
@@ -29,7 +29,7 @@
           "regio": "3 - Drenthe (VRD)",
           "posten": 87,
           "posten_foto": 18,
-          "voertuigen": 358,
+          "voertuigen": 362,
           "voertuigen_foto": 141
         },
         {
@@ -50,7 +50,7 @@
           "regio": "6 - Noord- en Oost-Gelderland (VNOG)",
           "posten": 105,
           "posten_foto": 19,
-          "voertuigen": 556,
+          "voertuigen": 558,
           "voertuigen_foto": 237
         },
         {
@@ -134,8 +134,8 @@
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
           "posten": 70,
           "posten_foto": 18,
-          "voertuigen": 400,
-          "voertuigen_foto": 267
+          "voertuigen": 403,
+          "voertuigen_foto": 269
         },
         {
           "regio": "19 - Zeeland (VRZ)",
@@ -148,7 +148,7 @@
           "regio": "20 - Midden en West-Brabant (VRMWB)",
           "posten": 120,
           "posten_foto": 46,
-          "voertuigen": 626,
+          "voertuigen": 627,
           "voertuigen_foto": 191
         },
         {
@@ -160,9 +160,9 @@
         },
         {
           "regio": "22 - Brabant-Zuidoost (VRBZO)",
-          "posten": 74,
+          "posten": 75,
           "posten_foto": 46,
-          "voertuigen": 425,
+          "voertuigen": 426,
           "voertuigen_foto": 244
         },
         {
