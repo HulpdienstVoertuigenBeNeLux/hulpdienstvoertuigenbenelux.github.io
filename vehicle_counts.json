@@ -67,7 +67,7 @@
     {
         "afkorting": "WO",
         "type": "Waterongevallenvoertuig",
-        "aantal": 66
+        "aantal": 67
     },
     {
         "afkorting": "WOA",
@@ -232,7 +232,7 @@
     {
         "afkorting": "TST-NB",
         "type": "Tankautospuit terreinvaardig natuurbrandbestrijding",
-        "aantal": 152
+        "aantal": 154
     },
     {
         "afkorting": "VKT-NB",
@@ -667,7 +667,7 @@
     {
         "afkorting": "AH",
         "type": "Arbeidshygiëne voertuig",
-        "aantal": 16
+        "aantal": 15
     },
     {
         "afkorting": "AHH",
@@ -926,6 +926,11 @@
     },
     {
         "afkorting": "COP-DCU",
+        "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
+        "aantal": 1
+    },
+    {
+        "afkorting": "COP-DCU",
         "type": "Commando/Coördinatiepost decentrale uitgifte",
         "aantal": 1
     },
@@ -933,6 +938,11 @@
         "afkorting": "AC-B",
         "type": "Algemeen commandant Brandweer",
         "aantal": 4
+    },
+    {
+        "afkorting": "AC-B",
+        "type": "Hoofdofficier van dienst Brandweer",
+        "aantal": 1
     },
     {
         "afkorting": "CDT-B",
@@ -985,6 +995,11 @@
         "aantal": 8
     },
     {
+        "afkorting": "FL",
+        "type": "Dienstauto",
+        "aantal": 1
+    },
+    {
         "afkorting": "GIMCOPI",
         "type": "Geo informatie medewerker COPI",
         "aantal": 2
@@ -1017,12 +1032,17 @@
     {
         "afkorting": "IM-COPI",
         "type": "Informatiemanager COPI",
-        "aantal": 38
+        "aantal": 37
     },
     {
         "afkorting": "IM-ROT",
         "type": "Informatiemanager ROT",
         "aantal": 5
+    },
+    {
+        "afkorting": "IM-ROT",
+        "type": "Informatiemanager COPI",
+        "aantal": 1
     },
     {
         "afkorting": "L-COPI",
@@ -1077,7 +1097,7 @@
     {
         "afkorting": "PR",
         "type": "Preventie",
-        "aantal": 5
+        "aantal": 4
     },
     {
         "afkorting": "ROL",
@@ -1087,7 +1107,7 @@
     {
         "afkorting": "TBO",
         "type": "Team brandonderzoek",
-        "aantal": 22
+        "aantal": 23
     },
     {
         "afkorting": "TC-B",
@@ -1097,7 +1117,7 @@
     {
         "afkorting": "TD",
         "type": "Technische dienst",
-        "aantal": 60
+        "aantal": 61
     },
     {
         "afkorting": "TL-QRT",
@@ -1128,6 +1148,11 @@
         "afkorting": "VL-B",
         "type": "Voorlichter Brandweer",
         "aantal": 27
+    },
+    {
+        "afkorting": "VL-B",
+        "type": "Dienstauto",
+        "aantal": 1
     },
     {
         "afkorting": "DA-DF",
@@ -1365,9 +1390,24 @@
         "aantal": 8
     },
     {
+        "afkorting": "OO",
+        "type": "Preventie",
+        "aantal": 1
+    },
+    {
+        "afkorting": "OO",
+        "type": "Officier van dienst Brandweer",
+        "aantal": 2
+    },
+    {
+        "afkorting": "OO",
+        "type": "Dienstauto",
+        "aantal": 1
+    },
+    {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 156
+        "aantal": 155
     },
     {
         "afkorting": "BMH-OTO",
