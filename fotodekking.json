@@ -1,29 +1,29 @@
 {
-  "bijgewerkt": "2026-12-27T19:55:51+00:00",
+  "bijgewerkt": "2026-12-28T01:27:48+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
         "posten": 2619,
-        "posten_foto": 557,
-        "voertuigen": 13665,
-        "voertuigen_foto": 5380
+        "posten_foto": 560,
+        "voertuigen": 13666,
+        "voertuigen_foto": 5394
       },
       "regios": [
         {
           "regio": "1 - Groningen (VRG)",
           "posten": 88,
-          "posten_foto": 19,
+          "posten_foto": 20,
           "voertuigen": 459,
-          "voertuigen_foto": 151
+          "voertuigen_foto": 159
         },
         {
           "regio": "2 - Fryslân (VRF)",
           "posten": 156,
-          "posten_foto": 30,
-          "voertuigen": 580,
-          "voertuigen_foto": 162
+          "posten_foto": 32,
+          "voertuigen": 581,
+          "voertuigen_foto": 166
         },
         {
           "regio": "3 - Drenthe (VRD)",
@@ -37,7 +37,7 @@
           "posten": 68,
           "posten_foto": 5,
           "voertuigen": 395,
-          "voertuigen_foto": 207
+          "voertuigen_foto": 208
         },
         {
           "regio": "5 - Twente (VRT)",
@@ -107,7 +107,7 @@
           "posten": 33,
           "posten_foto": 14,
           "voertuigen": 176,
-          "voertuigen_foto": 107
+          "voertuigen_foto": 108
         },
         {
           "regio": "15 - Haaglanden (VRH)",
@@ -391,7 +391,7 @@
         "posten": 1846,
         "posten_foto": 89,
         "voertuigen": 9349,
-        "voertuigen_foto": 1760
+        "voertuigen_foto": 1762
       },
       "regios": [
         {
@@ -637,7 +637,7 @@
           "posten": 90,
           "posten_foto": 7,
           "voertuigen": 356,
-          "voertuigen_foto": 111
+          "voertuigen_foto": 113
         },
         {
           "regio": "(geen regio)",
