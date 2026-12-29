@@ -2,7 +2,12 @@
     {
         "afkorting": "DA",
         "type": "Dienstauto",
-        "aantal": 832
+        "aantal": 833
+    },
+    {
+        "afkorting": "DA",
+        "type": "Tactisch officier meldkamer Brandweer",
+        "aantal": 1
     },
     {
         "afkorting": "DAT",
@@ -177,7 +182,7 @@
     {
         "afkorting": "TS",
         "type": "Tankautospuit",
-        "aantal": 1149
+        "aantal": 1148
     },
     {
         "afkorting": "TST",
@@ -1067,7 +1072,7 @@
     {
         "afkorting": "OVD-B",
         "type": "Officier van dienst Brandweer",
-        "aantal": 142
+        "aantal": 143
     },
     {
         "afkorting": "OVD-BZ",
@@ -1277,7 +1282,7 @@
     {
         "afkorting": "TS-BB",
         "type": "Tankautospuit bedrijfsbrandweer",
-        "aantal": 47
+        "aantal": 48
     },
     {
         "afkorting": "SB-BB",
@@ -1407,7 +1412,7 @@
     {
         "afkorting": "BMA-OTO",
         "type": "Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen",
-        "aantal": 155
+        "aantal": 156
     },
     {
         "afkorting": "BMH-OTO",
