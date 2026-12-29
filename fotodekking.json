@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-28T22:50:26+00:00",
+  "bijgewerkt": "2026-12-29T17:27:58+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2620,
         "posten_foto": 560,
-        "voertuigen": 13677,
-        "voertuigen_foto": 5396
+        "voertuigen": 13681,
+        "voertuigen_foto": 5394
       },
       "regios": [
         {
@@ -72,13 +72,13 @@
           "posten": 143,
           "posten_foto": 51,
           "voertuigen": 751,
-          "voertuigen_foto": 361
+          "voertuigen_foto": 360
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
           "posten": 121,
           "posten_foto": 17,
-          "voertuigen": 486,
+          "voertuigen": 487,
           "voertuigen_foto": 137
         },
         {
@@ -99,7 +99,7 @@
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
           "posten": 60,
           "posten_foto": 13,
-          "voertuigen": 406,
+          "voertuigen": 407,
           "voertuigen_foto": 169
         },
         {
@@ -127,22 +127,22 @@
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
           "posten": 152,
           "posten_foto": 37,
-          "voertuigen": 1112,
+          "voertuigen": 1113,
           "voertuigen_foto": 493
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
           "posten": 70,
           "posten_foto": 18,
-          "voertuigen": 403,
-          "voertuigen_foto": 269
+          "voertuigen": 404,
+          "voertuigen_foto": 270
         },
         {
           "regio": "19 - Zeeland (VRZ)",
           "posten": 143,
           "posten_foto": 61,
           "voertuigen": 577,
-          "voertuigen_foto": 280
+          "voertuigen_foto": 278
         },
         {
           "regio": "20 - Midden en West-Brabant (VRMWB)",
@@ -391,7 +391,7 @@
         "posten": 1846,
         "posten_foto": 89,
         "voertuigen": 9349,
-        "voertuigen_foto": 1762
+        "voertuigen_foto": 1795
       },
       "regios": [
         {
@@ -595,7 +595,7 @@
           "posten": 73,
           "posten_foto": 0,
           "voertuigen": 350,
-          "voertuigen_foto": 39
+          "voertuigen_foto": 72
         },
         {
           "regio": "Vlaams-Brabant Zone - West",
