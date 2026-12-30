@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-29T23:50:49+00:00",
+  "bijgewerkt": "2026-12-30T17:12:38+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2621,
         "posten_foto": 563,
         "voertuigen": 13686,
-        "voertuigen_foto": 5432
+        "voertuigen_foto": 5434
       },
       "regios": [
         {
@@ -37,7 +37,7 @@
           "posten": 68,
           "posten_foto": 5,
           "voertuigen": 395,
-          "voertuigen_foto": 209
+          "voertuigen_foto": 210
         },
         {
           "regio": "5 - Twente (VRT)",
@@ -58,7 +58,7 @@
           "posten": 79,
           "posten_foto": 11,
           "voertuigen": 431,
-          "voertuigen_foto": 196
+          "voertuigen_foto": 198
         },
         {
           "regio": "8 - Gelderland-Zuid (VRGZ)",
@@ -128,7 +128,7 @@
           "posten": 152,
           "posten_foto": 37,
           "voertuigen": 1113,
-          "voertuigen_foto": 497
+          "voertuigen_foto": 496
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
