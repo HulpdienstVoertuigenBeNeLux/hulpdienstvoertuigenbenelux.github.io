@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-30T17:12:38+00:00",
+  "bijgewerkt": "2026-12-30T23:52:41+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2621,
         "posten_foto": 563,
         "voertuigen": 13686,
-        "voertuigen_foto": 5434
+        "voertuigen_foto": 5435
       },
       "regios": [
         {
@@ -79,7 +79,7 @@
           "posten": 122,
           "posten_foto": 17,
           "voertuigen": 487,
-          "voertuigen_foto": 137
+          "voertuigen_foto": 138
         },
         {
           "regio": "11 - Zaanstreek-Waterland (VRZW)",
@@ -390,8 +390,8 @@
       "totaal": {
         "posten": 1846,
         "posten_foto": 89,
-        "voertuigen": 9343,
-        "voertuigen_foto": 1798
+        "voertuigen": 9345,
+        "voertuigen_foto": 1802
       },
       "regios": [
         {
@@ -406,7 +406,7 @@
           "posten": 45,
           "posten_foto": 3,
           "voertuigen": 231,
-          "voertuigen_foto": 24
+          "voertuigen_foto": 25
         },
         {
           "regio": "Antwerpen Zone - Rand",
@@ -420,7 +420,7 @@
           "posten": 62,
           "posten_foto": 3,
           "voertuigen": 381,
-          "voertuigen_foto": 44
+          "voertuigen_foto": 45
         },
         {
           "regio": "Antwerpen Zone - Taxandria",
@@ -531,8 +531,8 @@
           "regio": "Namen Zone - Dinaphi",
           "posten": 38,
           "posten_foto": 2,
-          "voertuigen": 166,
-          "voertuigen_foto": 21
+          "voertuigen": 168,
+          "voertuigen_foto": 23
         },
         {
           "regio": "Namen Zone - Nage",
