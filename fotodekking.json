@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-30T23:52:41+00:00",
+  "bijgewerkt": "2026-12-31T17:26:05+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2621,
         "posten_foto": 563,
         "voertuigen": 13686,
-        "voertuigen_foto": 5435
+        "voertuigen_foto": 5436
       },
       "regios": [
         {
@@ -128,7 +128,7 @@
           "posten": 152,
           "posten_foto": 37,
           "voertuigen": 1113,
-          "voertuigen_foto": 496
+          "voertuigen_foto": 497
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
@@ -388,10 +388,10 @@
       "code": "BE",
       "naam": "België",
       "totaal": {
-        "posten": 1846,
-        "posten_foto": 89,
-        "voertuigen": 9345,
-        "voertuigen_foto": 1802
+        "posten": 1847,
+        "posten_foto": 91,
+        "voertuigen": 9352,
+        "voertuigen_foto": 1840
       },
       "regios": [
         {
@@ -438,10 +438,10 @@
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Centre",
-          "posten": 78,
-          "posten_foto": 5,
-          "voertuigen": 331,
-          "voertuigen_foto": 66
+          "posten": 79,
+          "posten_foto": 7,
+          "voertuigen": 338,
+          "voertuigen_foto": 104
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Est",
