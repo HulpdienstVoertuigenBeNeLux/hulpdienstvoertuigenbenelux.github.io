@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-31T17:26:05+00:00",
+  "bijgewerkt": "2026-12-31T23:48:17+00:00",
   "landen": [
     {
       "code": "NL",
@@ -8,7 +8,7 @@
         "posten": 2621,
         "posten_foto": 563,
         "voertuigen": 13686,
-        "voertuigen_foto": 5436
+        "voertuigen_foto": 5441
       },
       "regios": [
         {
@@ -93,7 +93,7 @@
           "posten": 70,
           "posten_foto": 8,
           "voertuigen": 501,
-          "voertuigen_foto": 234
+          "voertuigen_foto": 239
         },
         {
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
