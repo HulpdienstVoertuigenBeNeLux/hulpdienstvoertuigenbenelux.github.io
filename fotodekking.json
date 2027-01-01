@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-31T23:48:17+00:00",
+  "bijgewerkt": "2027-01-01T17:38:31+00:00",
   "landen": [
     {
       "code": "NL",
@@ -7,8 +7,8 @@
       "totaal": {
         "posten": 2621,
         "posten_foto": 563,
-        "voertuigen": 13686,
-        "voertuigen_foto": 5441
+        "voertuigen": 13685,
+        "voertuigen_foto": 5448
       },
       "regios": [
         {
@@ -79,7 +79,7 @@
           "posten": 122,
           "posten_foto": 17,
           "voertuigen": 487,
-          "voertuigen_foto": 138
+          "voertuigen_foto": 139
         },
         {
           "regio": "11 - Zaanstreek-Waterland (VRZW)",
@@ -93,7 +93,7 @@
           "posten": 70,
           "posten_foto": 8,
           "voertuigen": 501,
-          "voertuigen_foto": 239
+          "voertuigen_foto": 243
         },
         {
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
@@ -120,15 +120,15 @@
           "regio": "16 - Hollands Midden (VRHM)",
           "posten": 93,
           "posten_foto": 21,
-          "voertuigen": 459,
-          "voertuigen_foto": 302
+          "voertuigen": 458,
+          "voertuigen_foto": 301
         },
         {
           "regio": "17 - Rotterdam-Rijnmond (VRR)",
           "posten": 152,
           "posten_foto": 37,
           "voertuigen": 1113,
-          "voertuigen_foto": 497
+          "voertuigen_foto": 499
         },
         {
           "regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
@@ -177,7 +177,7 @@
           "posten": 54,
           "posten_foto": 12,
           "voertuigen": 379,
-          "voertuigen_foto": 135
+          "voertuigen_foto": 136
         },
         {
           "regio": "25 - Flevoland (VRFL)",
@@ -391,7 +391,7 @@
         "posten": 1847,
         "posten_foto": 91,
         "voertuigen": 9352,
-        "voertuigen_foto": 1840
+        "voertuigen_foto": 1855
       },
       "regios": [
         {
@@ -420,7 +420,7 @@
           "posten": 62,
           "posten_foto": 3,
           "voertuigen": 381,
-          "voertuigen_foto": 45
+          "voertuigen_foto": 60
         },
         {
           "regio": "Antwerpen Zone - Taxandria",
