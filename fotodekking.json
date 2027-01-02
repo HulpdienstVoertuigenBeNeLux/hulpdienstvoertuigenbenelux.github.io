@@ -1,14 +1,14 @@
 {
-  "bijgewerkt": "2027-01-01T23:56:36+00:00",
+  "bijgewerkt": "2027-01-02T06:54:57+00:00",
   "landen": [
     {
       "code": "NL",
       "naam": "Nederland",
       "totaal": {
         "posten": 2621,
-        "posten_foto": 574,
+        "posten_foto": 577,
         "voertuigen": 13686,
-        "voertuigen_foto": 5459
+        "voertuigen_foto": 5465
       },
       "regios": [
         {
@@ -72,28 +72,28 @@
           "posten": 143,
           "posten_foto": 52,
           "voertuigen": 751,
-          "voertuigen_foto": 360
+          "voertuigen_foto": 361
         },
         {
           "regio": "10 - Noord-Holland-Noord (VRNHN)",
           "posten": 122,
-          "posten_foto": 20,
+          "posten_foto": 21,
           "voertuigen": 487,
-          "voertuigen_foto": 142
+          "voertuigen_foto": 143
         },
         {
           "regio": "11 - Zaanstreek-Waterland (VRZW)",
           "posten": 42,
           "posten_foto": 22,
           "voertuigen": 204,
-          "voertuigen_foto": 137
+          "voertuigen_foto": 138
         },
         {
           "regio": "12 - Kennemerland (VRK)",
           "posten": 70,
-          "posten_foto": 9,
+          "posten_foto": 10,
           "voertuigen": 501,
-          "voertuigen_foto": 249
+          "voertuigen_foto": 250
         },
         {
           "regio": "13 - Amsterdam-Amstelland (VRAA)",
@@ -177,12 +177,12 @@
           "posten": 54,
           "posten_foto": 12,
           "voertuigen": 379,
-          "voertuigen_foto": 137
+          "voertuigen_foto": 139
         },
         {
           "regio": "25 - Flevoland (VRFL)",
           "posten": 49,
-          "posten_foto": 5,
+          "posten_foto": 6,
           "voertuigen": 233,
           "voertuigen_foto": 96
         },
@@ -391,7 +391,7 @@
         "posten": 1846,
         "posten_foto": 91,
         "voertuigen": 9330,
-        "voertuigen_foto": 1856
+        "voertuigen_foto": 1858
       },
       "regios": [
         {
@@ -434,7 +434,7 @@
           "posten": 84,
           "posten_foto": 0,
           "voertuigen": 457,
-          "voertuigen_foto": 54
+          "voertuigen_foto": 56
         },
         {
           "regio": "Henegouwen Zone - Hainaut-Centre",
